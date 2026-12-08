@@ -8,6 +8,7 @@ authors:
     affiliation: Allen Institute for Neural Dynamics
 version: 0.1.0
 license: MIT
+doi: 10.5281/zenodo.24982797
 repository-code: "https://github.com/AllenNeuralDynamics/blockwave"
 keywords:
   - image denoising

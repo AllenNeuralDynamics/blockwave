@@ -1,6 +1,6 @@
 # blockwave
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](blockwave/pyproject.toml) [![CUDA 12](https://img.shields.io/badge/CUDA-12-76b900)](blockwave/README.md#install) [![OME-Zarr v3](https://img.shields.io/badge/OME--Zarr-v3-orange)](blockwave/README.md#zarr-store) [![Cite](https://img.shields.io/badge/cite-CITATION.cff-informational)](CITATION.cff)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982797.svg)](https://doi.org/10.5281/zenodo.24982797) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](blockwave/pyproject.toml) [![CUDA 12](https://img.shields.io/badge/CUDA-12-76b900)](blockwave/README.md#install) [![OME-Zarr v3](https://img.shields.io/badge/OME--Zarr-v3-orange)](blockwave/README.md#zarr-store) [![Cite](https://img.shields.io/badge/cite-CITATION.cff-informational)](CITATION.cff)
 
 blockwave denoises and compresses low-signal microscopy volumes on the GPU, at the frame rate of the camera. Each pixel
 is put into units of its own noise, the volume is denoised by block-matching collaborative filtering (the method of

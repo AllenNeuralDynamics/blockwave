@@ -1,0 +1,40 @@
+# machine-specific notes and data; PureDenoise_.jar is research-use only and must never be committed
+local/
+# the development record (experiment scripts, logs, notes): kept locally, not published
+archive/
+*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# data, stores and run output
+*.npy
+*.npz
+*.tif
+*.tiff
+*.ims
+*.h5
+*.hdf5
+*.zarr/
+*.log
+*.err
+stream_sim_results*.json
+*.pid
+__MACOSX/
+.DS_Store
+
+# the README figures' data is small and needed to redraw them
+!blockwave/docs/how_it_works/data/*.npz
+
+# Claude Code: local agent instructions and settings, not part of the published repository
+CLAUDE.md
+CLAUDE.local.md
+CLAUDE_*.md
+.claude/

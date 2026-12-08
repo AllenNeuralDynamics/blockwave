@@ -1,0 +1,12 @@
+[flake8]
+exclude =
+    .git,
+    __pycache__,
+    build,
+    archive,
+    local
+max-complexity = 10
+max-line-length = 160
+# black formats slices as a[x : y]; E203 and W503 are the two rules that contradict black.
+# The code keeps short related statements on one line (E701, E702, E704) and aligns comments (E261, E262).
+extend-ignore = E203, W503, E701, E702, E704, E261, E262

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blockwave"
+version = "0.1.0"
+description = "GPU denoising and error-bounded compression of low-signal microscopy volumes: block-matching denoiser, wavelet coder, zarr v3 store, camera ingest"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Adam Glaser" }, { name = "Claude" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x>=13", "numba>=0.59"]
+zarr = ["zarr>=3", "numcodecs>=0.13"]       # numcodecs: the lz4 / zstd codecs of blockwave.compress
+# tools/: TIFF / HDF5 / .ims input, real SPERR / SZ3 / ZFP through HDF5 filters, the reference BM4D (non-commercial licence), Noise2Void
+tools = ["tifffile", "h5py", "hdf5plugin>=4.4", "lz4", "zstandard>=0.22", "bm4d>=4.2", "careamics==0.3.5"]
+# the README's figures (docs/how_it_works/; with the gpu extra): plots, the comparison coders, the reference BM4D
+docs = ["matplotlib", "imagecodecs", "zstandard>=0.22", "lz4", "h5py", "hdf5plugin>=4.4", "bm4d>=4.2"]
+dev = ["pytest>=8", "zarr>=3", "tifffile", "h5py", "black", "isort"]
+
+[project.scripts]
+blockwave-record = "blockwave.ingest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 120
+target-version = ["py310", "py311", "py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-p no:cacheprovider"

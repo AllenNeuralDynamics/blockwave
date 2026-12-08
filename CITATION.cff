@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use blockwave, please cite it using the metadata below, together with BM4D and SPERR, whose ideas it reimplements."
+title: "blockwave: GPU denoising and error-bounded compression of low-signal microscopy images"
+type: software
+authors:
+  - family-names: Glaser
+    given-names: Adam
+    affiliation: Allen Institute for Neural Dynamics
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/AllenNeuralDynamics/blockwave"
+keywords:
+  - image denoising
+  - image compression
+  - error-bounded compression
+  - microscopy
+  - scientific cameras
+  - zarr
+  - GPU
+references:
+  - type: article
+    title: "Nonlocal transform-domain filter for volumetric data denoising and reconstruction"
+    authors:
+      - family-names: Maggioni
+        given-names: Matteo
+      - family-names: Katkovnik
+        given-names: Vladimir
+      - family-names: Egiazarian
+        given-names: Karen
+      - family-names: Foi
+        given-names: Alessandro
+    year: 2013
+    journal: "IEEE Transactions on Image Processing"
+    volume: 22
+    start: 119
+    end: 133
+    doi: 10.1109/TIP.2012.2210725
+  - type: conference-paper
+    title: "Lossy scientific data compression with SPERR"
+    authors:
+      - family-names: Li
+        given-names: Shaomeng
+      - family-names: Lindstrom
+        given-names: Peter
+      - family-names: Clyne
+        given-names: John
+    year: 2023
+    conference:
+      name: "IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+    url: "https://github.com/NCAR/SPERR"

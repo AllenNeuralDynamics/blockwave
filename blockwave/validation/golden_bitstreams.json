@@ -1,0 +1,37 @@
+{
+ "smooth_b1": {
+  "bound": 1.0,
+  "chunks": 6,
+  "bytes": 3713,
+  "sha256": "e50244674a148510fb24fed69575ff567b94427068a0dcc5518bf81384a1815b",
+  "recon_sha256": "e1ccb67ac61ea8982bc1fac09d0a8a5a021aa6b87d74f1c5ec0b7af033365444"
+ },
+ "smooth_b025": {
+  "bound": 0.25,
+  "chunks": 6,
+  "bytes": 10950,
+  "sha256": "49d3561f4af2c57cbf60d528723505f544b8b7e642f23e471b65c4d7a8c346ba",
+  "recon_sha256": "6308bce997deca67b7a2d66d346a95c64f8a69b065302cbb0cddf943c7a0c6cb"
+ },
+ "spots_b1": {
+  "bound": 1.0,
+  "chunks": 6,
+  "bytes": 9803,
+  "sha256": "bb916fd12504b5c6425e80fdeb48d7fc8a4fb50f6c7e1aa34b2be6ffc99b64a9",
+  "recon_sha256": "8852d6514641c763ed942cf50fa363dddce2fe99050983db03eec121f3cca6a5"
+ },
+ "flat_b1": {
+  "bound": 1.0,
+  "chunks": 6,
+  "bytes": 2303,
+  "sha256": "93a0a04da00bdce9b28276328cc386ee71861832247b385d90ef7ada5a78d32b",
+  "recon_sha256": "5b3dd3eeaa8d62f703a9f1637db7960533136e2f4cd7232c445d03c78707ab74"
+ },
+ "noise_b05": {
+  "bound": 0.5,
+  "chunks": 6,
+  "bytes": 975644,
+  "sha256": "dbe61a32cb88d85d888c692f2b2435fdc7edd17e4a742ed5c201a7b0916e61ad",
+  "recon_sha256": "3a5ad5eb4bdc1f846d533fe4e4d102fad2955e290725ad5e455a8cbe83c2a17a"
+ }
+}

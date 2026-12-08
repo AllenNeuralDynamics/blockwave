@@ -1,0 +1,47 @@
+{
+ "origin_yx": [
+  1024,
+  6144
+ ],
+ "sensor_offset_dn": 34.86181640625,
+ "sensor_read_noise_e": 2.6237952709198,
+ "gain": 0.719493,
+ "noise_var_T": 1.2662765979766846,
+ "rows": [
+  {
+   "version": "raw",
+   "ratio_wavelet1": null,
+   "mse": 1.2662765979766846,
+   "mse_foreground": null,
+   "fine_detail": 1.0
+  },
+  {
+   "version": "none",
+   "ratio_wavelet1": 540.7295581267928,
+   "mse": 0.033872127532958984,
+   "mse_foreground": 0.5316085815429688,
+   "fine_detail": 0.3729651412958792
+  },
+  {
+   "version": "O",
+   "ratio_wavelet1": 519.5954040075568,
+   "mse": 0.029523849487304688,
+   "mse_foreground": 0.5170402526855469,
+   "fine_detail": 0.33025815514492274
+  },
+  {
+   "version": "R",
+   "ratio_wavelet1": 652.7528134696379,
+   "mse": 0.033780574798583984,
+   "mse_foreground": 0.5320277214050293,
+   "fine_detail": 0.3648382716727584
+  },
+  {
+   "version": "OR",
+   "ratio_wavelet1": 653.1212737588928,
+   "mse": 0.029532909393310547,
+   "mse_foreground": 0.5079345703125,
+   "fine_detail": 0.31637925159617974
+  }
+ ]
+}
